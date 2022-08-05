@@ -2,7 +2,7 @@
 
 Table Prête is a clone of OpenTable, a popular website for restaurant reservations. Table Prête will allow users to virtually make reservations at restaurants, update those reservations if necessary and leave comments and reviews about their dining experience.
 
-1. Hosting on Heroku (08/12/2022, 1 day)
+## 1. Hosting on Heroku (08/12/2022, 1 day) ##
 
 2. New Account Creation, Login & Guest/Demo Login (08/13/2020, 2 days)
 * Users can sign up, sign in and log out
