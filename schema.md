@@ -14,6 +14,8 @@
 | `location` | string | not null |
 | `owner` | boolean | default: `false` |
 | `event_booker` | boolean | default: `false` |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -21,14 +23,16 @@
 * index on `session_token, unique: true`
 * `has_many reservations`
 * `has_many reviews`
-* `has_many favorites`
+* `has_many saved_restaurants`
 
 ## `restaurant` ##
 
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `owner_id` | integer | not null, foreign key |
+| `name` | string | not null, indexed |
+| `owner_id` | integer | not null, indexed, foreign key |
+| `description` | text | not null |
 | `dining_style` | string | not null |
 | `cuisine_type` | string | not null |
 | `business_hours` | string | not null |
@@ -40,4 +44,14 @@
 | `neighborhood` | string | not null |
 | `parking_details` | string | not null |
 | `extra_info` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at`| datetime | not null |
+
+* index on `name`
+* index on `owner_id`
+* `has_many reviews`
+* `has_many reviewers`
+
+## reservations ##
+
 
