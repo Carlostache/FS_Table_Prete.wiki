@@ -51,7 +51,46 @@
 * index on `owner_id`
 * `has_many reviews`
 * `has_many reviewers`
+* `has_many reservations`
 
 ## reservations ##
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `date` | datetime | not null |
+| `time` | datetime | not null |
+| `group_size` | integer | not null |
+| `user_phone` | string | not null |
+| `user_id` | integer | not null, foreign key |
+| `restaurant_id` | integer | not null, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at`| datetime | not null |
+
+* index on `restaurant_id`
+* index on `user_id`
+* `belongs_to user`
+* `belongs_to restaurant`
+
+## reviews ##
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `body` | text | not null |
+| `overall_rating` | integer | not null |
+| `food_rating` | integer | not null |
+| `service_rating` | integer | not null |
+| `ambiance_rating` | integer | not null |
+| `user_id` | integer | not null, foreign key |
+| `restaurant_id` | integer | not null, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at`| datetime | not null |
+
+* index on `restaurant_id`
+* index on `user_id`
+* `belongs_to user`
+* `belongs_to restaurant`
+
 
 
