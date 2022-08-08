@@ -53,7 +53,7 @@
 * `has_many reviewers`
 * `has_many reservations`
 
-## reservations ##
+## `reservations` ##
 
 | column name | data type | details |
 |---|---|---|
@@ -72,7 +72,7 @@
 * `belongs_to user`
 * `belongs_to restaurant`
 
-## reviews ##
+## `reviews` ##
 
 | column name | data type | details |
 |---|---|---|
@@ -92,5 +92,16 @@
 * `belongs_to user`
 * `belongs_to restaurant`
 
+## `saved` ##
 
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `restaurant_id` | integer | not null, primary key |
+| `user_id` | integer | not null, primary key |
 
+* index on `restaruant_id`
+* index on `user_id`
+* `belongs_to user`
+* `belongs_to restaurant`
+* this is a joins table
