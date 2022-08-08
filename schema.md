@@ -10,8 +10,19 @@
 | `email` | string | not null, indexed, unique |
 | `phone_number` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
-| `session_token` | string | not null |
+| `session_token` | string | not null, indexed, unique |
 | `location` | string | not null |
 | `owner` | boolean | default: `false` |
-| `event_booker | boolean | default" `false` |
+| `event_booker` | boolean | default: `false` |
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `phone_number, unique: true`
+* index on `session_token, unique: true`
+* `has_many reservations`
+* `has_many reviews`
+* `has_many favorites`
+
+
+
 
