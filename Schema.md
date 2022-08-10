@@ -33,6 +33,7 @@
 | `name` | string | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `description` | text | not null |
+| `pricing` | integer | not null |
 | `dining_style` | string | not null |
 | `cuisine_type` | string | not null |
 | `business_hours` | string | not null |
