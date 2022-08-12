@@ -8,4 +8,4 @@ Welcome to the Table Prête wiki!
 + [Schema](schema)
 + [Sample State](Sample-State)
 + [Frontend Routes & Components](frontend)
-+ [Backend Routes](backend)
++ [Backend Routes](Backend-Routes)
