@@ -12,7 +12,6 @@
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `location` | string | not null |
-| `owner` | boolean | default: `false` |
 | `event_booker` | boolean | default: `false` |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -31,7 +30,6 @@
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
-| `owner_id` | integer | not null, indexed, foreign key |
 | `description` | text | not null |
 | `pricing` | integer | not null |
 | `dining_style` | string | not null |
@@ -48,8 +46,7 @@
 | `created_at` | datetime | not null |
 | `updated_at`| datetime | not null |
 
-* index on `name`
-* index on `owner_id`
+* index on `name, unique: true`
 * `has_many reviews`
 * `has_many reviewers`
 * `has_many reservations`
