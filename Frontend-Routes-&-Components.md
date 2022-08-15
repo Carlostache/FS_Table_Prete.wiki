@@ -12,11 +12,11 @@
 
 ### Accessible when logged in
 
-*`/users/:userId` - presents user profile with a sidebar that allows the user to switch between a reservations tab, a saved restaurant tab, and an account tab. defaults to reservation tab
-*`restaurant/restaurantId/reviews` - allows user to create a review on the associated restaurant
-*`restaurant/restaurantId/reservation` - allows user to make a reservation at the associated restaurant
-*`reviews/reviewId/edit` - allows current user to edit an existing review if their id matches that of the review's `user_id`
-*`reservation/reservationId/edit` - allows current user to edit an existing reservation if their id matches that of the reservation's `user_id`
+* `/users/:userId` - presents user profile with a sidebar that allows the user to switch between a reservations tab, a saved restaurant tab, and an account tab. defaults to reservation tab
+* `restaurant/restaurantId/reviews` - allows user to create a review on the associated restaurant
+* `restaurant/restaurantId/reservation` - allows user to make a reservation at the associated restaurant
+* `reviews/reviewId/edit` - allows current user to edit an existing review if their id matches that of the review's `user_id`
+* `reservation/reservationId/edit` - allows current user to edit an existing reservation if their id matches that of the reservation's `user_id`
 
 
 ## Components Layout
