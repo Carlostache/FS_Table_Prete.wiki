@@ -30,5 +30,19 @@
 * `POST /api/restaurants/:restaurant_id/reservation` - allows logged in user to make a reservation at the associated restaurant
 * `GET /api/reservations/:id` - brings logged in user to their reservation page that lists all their current reservations
 * `PATCH /api/reservations/:id` - allows user to submit edited reservation information for a currently existing reservation
-* `DELETE /api/reservations/:id` allows user to delete a reservation from their reservation page in their profile
+* `DELETE /api/reservations/:id` allows user to delete a reservation from their reservations page
+
+# **`reviews`**
+
+* `POST /api/restaurants/:restaurant_id/reviews` - allows logged in user to write a review for associated restaurant
+* `GET /api/restaurants/:restaurant_id/reviews` - link to a longer list of reviews on a given restaurants page
+* `PATCH /api/reviews/:id` - lets users submit an edited version of an existing review that will overwrite their old review
+* `DELETE /api/reviews/:id` - lets user delete any review that they have created
+
+# **`saved`**
+
+* `POST /api/restaurants/:restaurant_id/saved` - creates a joins table association between the restaurant and the logged in user, marks the restaurant as saved on the user's profile
+* `DELETE /api/restaurants/:restaurant_id/saved` - removes the saved restaurant from a logged in user's profile
+
+
 
