@@ -7,5 +7,5 @@ Welcome to the Table Prête wiki!
 + [MVP List](mvp-list)
 + [Schema](schema)
 + [Sample State](Sample-State)
-+ [Frontend Routes & Components](frontend)
++ [Frontend Routes & Components](Frontend-Routes-&-Components)
 + [Backend Routes](Backend-Routes)
